@@ -19,6 +19,7 @@ I'm still figuring out exactly where I want to go in the future, but this experi
 ## Contents
 
 - [My Programs](#my-programs)
+- [Additional Coursework](#additional-coursework)
 - [My Journey in Pre-CS](#my-journey-in-pre-cs)
 - [What I Learned in Each Topic](#what-i-learned-in-each-topic)
 - [Final Reflection](#final-reflection)
@@ -28,7 +29,7 @@ I'm still figuring out exactly where I want to go in the future, but this experi
 
 ## My Programs
 
-This section contains the Java programs I completed throughout the five topics in FOOP. Each folder corresponds to a topic covered in Hurtado.
+This section contains the Java programs I completed throughout the five main topics in FOOP. Each folder corresponds to a topic covered in Hurtado.
 
 | Folder | Hurtado Tile | What's Inside |
 |---|---|---|
@@ -37,6 +38,15 @@ This section contains the Java programs I completed throughout the five topics i
 | [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
 | [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, and encapsulation |
 | [05-Inheritance](05-Inheritance) | Topic 5 | Inheritance, extends, super, and method overriding |
+
+## Additional Coursework
+
+Aside from the five main topics, this portfolio also includes folders for other assessments and submissions completed throughout the course.
+
+| Folder | What's Inside |
+|---|---|
+| [Tests](Tests) | Java programs and files related to course tests and assessments |
+| [Performance-tasks](Performance-tasks) | Performance task submissions and related Java files |
 
 ---
 
